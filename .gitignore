@@ -1,0 +1,76 @@
+﻿# Excluded projects and data
+/data/
+/qdev_arc/
+
+# Research data and datasets
+*.parquet
+*.csv
+*.jsonl
+*.feather
+*.orc
+*.fits
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.dat
+*.tab
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Environments and dependencies
+.venv/
+venv/
+env/
+ENV/
+site-packages/
+node_modules/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Runtime outputs
+runs/
+outputs/
+artifacts/
+checkpoints/
+logs/
+cache/
+caches/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Compiled binaries and libraries
+*.dll
+*.exe
+*.so
+*.dylib
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials and private configuration
+.env
+.env.*
+*.pem
+*.key
+secrets.*

@@ -1,0 +1,6 @@
+panel_id: model_score
+title: Model Score
+series:
+  - label: Score
+    color: "#006d77"
+

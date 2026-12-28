@@ -1,0 +1,6 @@
+panel_id: volatility
+title: Volatility
+series:
+  - label: Volatility
+    color: "#ff6b6b"
+

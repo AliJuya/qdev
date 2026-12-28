@@ -1,0 +1,1 @@
+"""Path feature namespace."""

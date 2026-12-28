@@ -1,0 +1,3 @@
+DEFAULT_THEME_ID = "dark"
+DEFAULT_RENDERER_ID = "plotly"
+

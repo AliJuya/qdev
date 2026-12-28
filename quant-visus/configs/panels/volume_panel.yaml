@@ -1,0 +1,6 @@
+panel_id: volume
+title: Volume
+series:
+  - label: Volume
+    color: "#4fd1c5"
+

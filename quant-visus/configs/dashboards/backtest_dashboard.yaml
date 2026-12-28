@@ -1,0 +1,7 @@
+dashboard_id: backtest_dashboard
+title: Backtest Dashboard
+theme: dark
+source:
+  kind: quantos_backtest
+  run_dir: C:/path/to/run
+

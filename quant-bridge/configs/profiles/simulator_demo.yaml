@@ -1,0 +1,6 @@
+adapter: simulator
+venue: simulator
+broker: simulator
+account_id: paper_main
+options:
+  matching_mode: fifo

@@ -1,0 +1,11 @@
+theme_id: light
+title: QuantVisus Light
+background: "#f5f7fb"
+paper: "#ffffff"
+text: "#192133"
+grid: "#d7dfed"
+accent: "#006d77"
+positive: "#1f9d55"
+negative: "#d64545"
+muted: "#62718a"
+

@@ -1,0 +1,5 @@
+panel_id: execution
+title: Execution
+series:
+  - label: Latency
+    color: "#d64545"

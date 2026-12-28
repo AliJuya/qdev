@@ -1,0 +1,7 @@
+dashboard_id: portfolio_dashboard
+title: Portfolio Dashboard
+theme: dark
+source:
+  kind: quantbridge_live
+  profile: binance_usdm_main
+

@@ -1,0 +1,8 @@
+dashboard_id: rally_viewer
+title: Rally Viewer
+theme: light
+source:
+  kind: qresearch_rally
+  run_dir: C:/path/to/research_run
+  event_id: E-100
+

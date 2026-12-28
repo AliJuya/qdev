@@ -1,0 +1,7 @@
+adapter: binance_usdm
+venue: binance_usdm
+broker: binance
+account_id: main
+credentials_ref: C:\vscodedev\Q_Syntheke\synth.py
+options:
+  base_url: https://fapi.binance.com

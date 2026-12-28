@@ -1,0 +1,9 @@
+dashboard_id: trade_viewer
+title: Trade Viewer
+theme: dark
+source:
+  kind: quantos_trade
+  run_dir: C:/path/to/run
+  trade_id: T-001
+  market_path: C:/path/to/candles.csv
+

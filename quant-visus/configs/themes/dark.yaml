@@ -1,0 +1,11 @@
+theme_id: dark
+title: QuantVisus Dark
+background: "#0b1020"
+paper: "#111931"
+text: "#e8eefc"
+grid: "#2b3553"
+accent: "#4fd1c5"
+positive: "#2ec27e"
+negative: "#ff6b6b"
+muted: "#8c99b4"
+
